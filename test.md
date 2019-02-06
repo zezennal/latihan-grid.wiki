@@ -1,7 +1,7 @@
 ##### Table of Contents  
 [Headers](#headers)  
 [Emphasis](#emphasis)  
-[Tiga](#tiga)
+[Tiga](#tiga)  
 ...snip...    
 <a name="headers"/>
 ## Headers
@@ -67,10 +67,8 @@ sdsa
 d
 
 asdas
-
-
-<a name="emphasis"/>
-# Emphasis
+<a name="emphasis"/>  
+## Emphasis
 ini jjjajjjajjajjjjjjdsajjjjjsdajjjjjj
 
 aa  
